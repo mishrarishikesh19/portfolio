@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishikesh Mishra - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <div class="blob-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-content">
+            <a href="#" class="logo">Rishikesh Mishra<span></span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="btn-primary">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content reveal">
+                <p class="greeting">Hi, I'm</p>
+                <h1 class="name">Rishikesh Mishra</h1>
+                <h2 class="title">I'm a <span class="gradient-text typewriter"></span><span
+                        class="cursor-blink">|</span></h2>
+                <p class="description">I build premium, aesthetic, and dynamic web experiences that turn ideas into
+                    reality. Let's create something extraordinary together.</p>
+                <div class="cta-group">
+                    <a href="#projects" class="btn-primary btn-large">View My Work</a>
+                    <a href="#contact" class="btn-secondary btn-large">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal fade-right">
+                <div class="glass-card mockup" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare
+                    data-tilt-max-glare="0.5">
+                    <div class="mockup-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="mockup-body">
+                        <pre><code>const developer = {
+    name: "Rishikesh Mishra",
+    passion: "Building beautiful webs",
+    coffee: true,
+    code() {
+        return "Hello World!";
+    }
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="section-header reveal">
+                <h2 class="section-title">About Me</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content reveal">
+                <div class="about-text glass-panel">
+                    <p>I am a passionate web developer focused on creating highly interactive, user-centric interfaces.
+                        My expertise spans HTML, CSS, JavaScript, and modern design principles. I believe that
+                        aesthetics and performance should go hand-in-hand to deliver memorable experiences.</p>
+                    <div class="skills-grid">
+                        <div class="skill-tag">HTML5</div>
+                        <div class="skill-tag">CSS3 (Vanilla)</div>
+                        <div class="skill-tag">JavaScript (ES6+)</div>
+                        <div class="skill-tag">UI/UX Design</div>
+                        <div class="skill-tag">Responsive Layouts</div>
+                        <div class="skill-tag">Animations</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="section-header reveal">
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="project-grid">
+                <div class="project-card glass-panel reveal" data-tilt data-tilt-max="5" data-tilt-speed="400"
+                    data-tilt-scale="1.02">
+                    <div class="project-image" style="background: linear-gradient(45deg, #ff007f, #7928ca)"></div>
+                    <div class="project-info">
+                        <h3>Lumière Dining</h3>
+                        <p>A premium restaurant website featuring dark themes, gold accents, and dynamic menu layouts.
+                        </p>
+                        <a href="https://github.com/rishikesh/lumiere" target="_blank" class="view-btn">View Project
+                            &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card glass-panel reveal">
+                    <div class="project-image" style="background: linear-gradient(45deg, #00dfd8, #007cf0)"></div>
+                    <div class="project-info">
+                        <h3>Gym Manager</h3>
+                        <p>A full-stack gym management dashboard featuring user roles and analytics visualizations.</p>
+                        <a href="https://github.com/rishikesh/gym-manager" target="_blank" class="view-btn">View Project
+                            &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="contact-box glass-panel reveal">
+                <h2>Ready to Start a Project?</h2>
+                <p>I'm currently available for freelance work and open to new opportunities.</p>
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content glass-panel reveal">
+            <div class="footer-section">
+                <h3>Rishikesh Mishra</h3>
+                <p>Building premium web experiences.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Connect With Me</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com/mishrarishikesh19" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                    <a href="https://www.facebook.com/rishikesh.mishra.779642?mibextid=ZbWKwL" target="_blank" class="social-link"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="https://wa.me/917970658679?text=Hi%20Rishikesh%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" class="social-link"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <div class="social-links">
+                    <a href="tel:+917970658679" class="social-link"><i class="fa-solid fa-phone"></i> +91 7970658679</a>
+                    <a href="mailto:rk6013471@gmail.com" class="social-link"><i class="fa-solid fa-envelope"></i> rk6013471@gmail.com</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rishikesh Mishra. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
